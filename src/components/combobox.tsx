@@ -116,7 +116,7 @@ export const Combobox: React.FC<ComboboxProps> = ({
           )}
         >
           <span className="truncate">{triggerLabel || placeholder}</span>
-          <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
+          <ChevronsUpDown className="ms-2 h-4 w-4 shrink-0 opacity-50" />
         </Button>
       </PopoverTrigger>
       <PopoverContent className={cn('w-[--radix-popover-trigger-width] p-0', className)} align="start">
@@ -154,7 +154,7 @@ export const Combobox: React.FC<ComboboxProps> = ({
                 >
                   <Check
                     className={cn(
-                      'mr-2 h-4 w-4',
+                      'me-2 h-4 w-4',
                       value === option.value ? 'opacity-100' : 'opacity-0',
                     )}
                   />
@@ -169,7 +169,7 @@ export const Combobox: React.FC<ComboboxProps> = ({
                   value={`__create__${trimmedQuery}`}
                   onSelect={() => commit(trimmedQuery)}
                 >
-                  <Plus className="mr-2 h-4 w-4" />
+                  <Plus className="me-2 h-4 w-4" />
                   {createLabel(trimmedQuery)}
                 </CommandItem>
               </CommandGroup>
