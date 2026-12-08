@@ -1,10 +1,10 @@
 import type * as React from "react"
 import { Toaster as Sonner, type ToasterProps } from "sonner"
 
-import { useThemeMode } from "../theme/theme-provider"
+import { useOptionalThemeMode } from "../theme/theme-provider"
 
 const Toaster = (props: ToasterProps) => {
-  const { mode } = useThemeMode()
+  const mode = useOptionalThemeMode()
   return (
     <Sonner
       theme={mode}

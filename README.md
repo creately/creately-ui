@@ -45,3 +45,13 @@ bun run lint && bun run typecheck && bun run build
 
 Local consumption before publishing: in the consuming app, `"@creately/ui": "file:../creately-ui"`
 (run `bun run build` here first).
+
+## Brand assets
+
+`@creately/ui/assets/creately-logo.svg` (wordmark, light backgrounds) and
+`@creately/ui/assets/creately-logo-mark.svg` (mark only). Import them through your bundler.
+
+## Theme
+
+creately-ai's dashboard is light-only. Light-only apps can skip `ThemeProvider`; components that
+care (`Toaster`) default to light.

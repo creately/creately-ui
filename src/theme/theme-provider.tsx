@@ -60,6 +60,9 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode; defaultMode?: 
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
 }
 
+/** Theme mode when a ThemeProvider is mounted; light otherwise (light-only apps skip the provider). */
+export const useOptionalThemeMode = (): ThemeMode => React.useContext(ThemeContext)?.mode ?? "light"
+
 export const useThemeMode = (): ThemeContextValue => {
   const ctx = React.useContext(ThemeContext)
   if (!ctx) throw new Error("useThemeMode must be used within ThemeProvider")
