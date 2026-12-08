@@ -1,0 +1,194 @@
+/*
+ * @creately/ui design tokens.
+ * Consumers:  @import "tailwindcss";  @import "@creately/ui/styles.css";
+ * Fonts (DM Sans / DM Mono) are loaded by the consuming app via <link>.
+ */
+@import "tw-animate-css";
+
+@source "./components";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  /* ───────────── Creately brand · navy + coral ───────────── */
+  --color-navy-900: #0a1f3d;
+  --color-navy-800: #0d2a4d;
+  --color-navy-700: #15355f;
+  --color-navy-600: #2a4a78;
+  --color-navy-500: #466493;
+  --color-navy-400: #7e95b6;
+  --color-navy-300: #b6c4d8;
+  --color-navy-200: #d8e0ec;
+  --color-navy-100: #eef2f8;
+  --color-navy-50:  #f7f9fc;
+
+  --color-coral-700: #c2493a;
+  --color-coral-600: #e1554a;
+  --color-coral-500: #f4604c;
+  --color-coral-400: #f78277;
+  --color-coral-300: #fbb1aa;
+  --color-coral-200: #fdd6d2;
+  --color-coral-100: #fff0ee;
+
+  /* ───────────── Ink neutrals ───────────── */
+  --color-ink-900: #0e1726;
+  --color-ink-700: #2d3a52;
+  --color-ink-500: #5b6b85;
+  --color-ink-400: #8593a8;
+  --color-ink-300: #b3bcca;
+  --color-ink-200: #d6dbe3;
+  --color-ink-100: #ebeef3;
+  --color-ink-50:  #f6f7fa;
+
+  /* ───────────── Semantic ───────────── */
+  --color-success: #1ea672;
+  --color-success-bg: #e3f7ee;
+  --color-warning: #e29400;
+  --color-warning-bg: #fdf3d8;
+  --color-danger: #d63a3a;
+  --color-danger-bg: #fbe6e6;
+  --color-info: #2a73e4;
+  --color-info-bg: #e3eefb;
+
+  /* ───────────── Type ───────────── */
+  --font-sans: "DM Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-display: "DM Sans", "Inter", -apple-system, sans-serif;
+  --font-mono: "DM Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+@theme inline {
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-canvas: var(--canvas);
+}
+
+:root {
+  --radius: 4px;
+  --background: #ffffff;
+  --foreground: var(--color-ink-900);
+  --card: #ffffff;
+  --card-foreground: var(--color-ink-900);
+  --popover: #ffffff;
+  --popover-foreground: var(--color-ink-900);
+  --primary: var(--color-navy-900);
+  --primary-foreground: #ffffff;
+  --secondary: #f3f4f6;
+  --secondary-foreground: #0f172a;
+  --muted: #f3f4f6;
+  --muted-foreground: #475569;
+  --accent: #f9fafb;
+  --accent-foreground: #0f172a;
+  --destructive: #ef4444;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #08436b;
+  --chart-1: #3b82f6;
+  --chart-2: #06b6d4;
+  --chart-3: #8b5cf6;
+  --chart-4: #f59e0b;
+  --chart-5: #10b981;
+  --sidebar: #ffffff;
+  --sidebar-foreground: var(--color-ink-700);
+  --sidebar-primary: var(--color-navy-900);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--color-navy-100);
+  --sidebar-accent-foreground: var(--color-navy-900);
+  --sidebar-border: var(--color-ink-100);
+  --sidebar-ring: var(--color-navy-900);
+  --canvas: #f7f8fa;
+}
+
+.dark {
+  --background: #0b1020;
+  --foreground: #f8fafc;
+  --card: #111827;
+  --card-foreground: #f8fafc;
+  --popover: #111827;
+  --popover-foreground: #f8fafc;
+  --primary: #9dc4f8;
+  --primary-foreground: #0b1020;
+  --secondary: #1f2937;
+  --secondary-foreground: #f8fafc;
+  --muted: #1f2937;
+  --muted-foreground: #9ca3af;
+  --accent: #1f2937;
+  --accent-foreground: #f8fafc;
+  --destructive: #f87171;
+  --border: rgba(255, 255, 255, 0.12);
+  --input: rgba(255, 255, 255, 0.16);
+  --ring: #9dc4f8;
+  --chart-1: #60a5fa;
+  --chart-2: #22d3ee;
+  --chart-3: #a78bfa;
+  --chart-4: #fbbf24;
+  --chart-5: #34d399;
+  --sidebar: #111827;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-primary: #9dc4f8;
+  --sidebar-primary-foreground: #0b1020;
+  --sidebar-accent: #1f2937;
+  --sidebar-accent-foreground: #f8fafc;
+  --sidebar-border: rgba(255, 255, 255, 0.12);
+  --sidebar-ring: #9dc4f8;
+  --canvas: #0e162a;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 11px;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-coral-600);
+  }
+  .eyebrow-muted {
+    color: var(--color-ink-500);
+  }
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+  }
+}
