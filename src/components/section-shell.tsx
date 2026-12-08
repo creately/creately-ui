@@ -15,8 +15,8 @@ export const SectionShell: React.FC<SectionShellProps> = ({ title, description, 
   <section data-slot="section-shell" className={cn("space-y-4 p-5", className)}>
     <header className="flex items-start justify-between gap-3">
       <div className="min-w-0 space-y-1">
-        <h3 className="text-foreground text-sm font-semibold">{title}</h3>
-        {description && <p className="text-muted-foreground text-sm">{description}</p>}
+        <h3 className="text-navy-900 text-sm font-semibold">{title}</h3>
+        {description && <p className="text-ink-500 text-[13px]">{description}</p>}
       </div>
       {actions && <div className="flex shrink-0 items-center gap-2">{actions}</div>}
     </header>
