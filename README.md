@@ -55,3 +55,9 @@ Local consumption before publishing: in the consuming app, `"@creately/ui": "fil
 
 creately-ai's dashboard is light-only. Light-only apps can skip `ThemeProvider`; components that
 care (`Toaster`) default to light.
+
+## Release
+
+Bump `version` in package.json, commit, then tag `vX.Y.Z` and push the tag. CI lints, typechecks,
+builds and publishes to npm (needs the `NPM_TOKEN` repo secret). Consumers then depend on
+`"@creately/ui": "^X.Y.Z"` instead of the local `file:` path.
